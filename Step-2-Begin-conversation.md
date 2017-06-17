@@ -27,3 +27,4 @@
     };
  
     // ADD HELPER FUNCTIONS HERE
+  }
