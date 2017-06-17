@@ -3,8 +3,10 @@ Things to try = show them in Alexa App
 What's New?
 
 Alexa's new features and skills.
+
 Just for fun
 "Alexa, play a game"
+
 Discover more games.
 Access Apple iCloud calendar
 "Alexa, what's on my calendar today?"
