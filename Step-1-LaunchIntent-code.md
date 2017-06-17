@@ -1,14 +1,14 @@
-var Alexa = require('alexa-sdk');
+    var Alexa = require('alexa-sdk');
 
- exports.handler = function(event, context, callback) {
+    exports.handler = function(event, context, callback) {
      var alexa = Alexa.handler(event, context);
      alexa.registerHandlers(handlers);
      alexa.execute();
- };
+    };
  
- // ADD CONSTANTS HERE
+    // ADD CONSTANTS HERE
 
- var handlers = {
+    var handlers = {
      'LaunchRequest': function () {
          this.emit('MyIntent');
      },
@@ -18,6 +18,6 @@ var Alexa = require('alexa-sdk');
      }
      
      // ADD MORE HANDLERS HERE
- };
+    };
  
- // ADD HELPER FUNCTIONS HERE
+    // ADD HELPER FUNCTIONS HERE
