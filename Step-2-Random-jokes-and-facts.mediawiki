@@ -1,0 +1,48 @@
+ var Alexa = require('alexa-sdk');
+ 
+ // ADD CONSTANTS HERE
+ const languageStrings = {
+              FACTS: [
+                  'A year on Mercury is just 88 days long.',
+                  'Fact 2'
+              ],
+              JOKES: [ // jokes from http://www.funology.com/outer-space-jokes/
+                  'What is a spaceman’s favorite chocolate?<break time=\"1s\"/> A marsbar!',
+                  'Joke 2'
+              ],
+              TRIP_INTRO: ["Let's go travelling!"],
+              HELP_MESSAGE: 'This is a skill for GWC... What can I help you with?',
+              HELP_REPROMPT: 'What can I help you with?',
+              STOP_MESSAGE: 'Goodbye!',
+              LAUNCH_MESSAGE: 'Welcome. I know facts and I even know a joke.',
+              LAUNCH_MESSAGE_REPROMPT: 'Try asking me to tell you something about world.'
+  };
+
+ var handlers = {
+     'LaunchRequest': function () {
+         this.emit('MyIntent');
+     },
+     /*
+  Alexa, ask <invocation_name> for a fact
+  Alexa, ask <invocation_name> to tell me a fact
+  */
+ 'FactIntent' : function () {
+       this.emit(':tell', 'Singing in the rain');
+ },
+  /*
+   Alexa, ask <invocation_name> for a joke
+   Alexa, ask <invocation_name> to tell me a joke
+  */
+ 'JokeIntent' : function () {
+       this.emit(':tell', 'Chuck Norris calls David Guetta and asks him: David, what do you mean by the world is mine?');
+  }
+}
+    
+ // ADD HELPER FUNCTIONS HERE
+ function randomPhrase(myData) {
+       // the argument is an array [] of words or phrases
+       var i = 0;
+       i = Math.floor(Math.random() * myData.length);
+       return(myData[i]);
+   }
+}
