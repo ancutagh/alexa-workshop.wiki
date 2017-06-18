@@ -25,7 +25,7 @@
      },
      
      'MyIntent': function () {
-         this.emit(':tell', 'Hello World from Alexa!');
+         this.emit(':ask', "Do you want to hear a fact, a joke or plan your trip?", "Fact or joke or plan your trip?");
      },
      
       /*
