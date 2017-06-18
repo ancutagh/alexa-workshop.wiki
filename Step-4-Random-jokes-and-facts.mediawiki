@@ -33,8 +33,12 @@
        const jokes_array = languageStrings.JOKES;
        this.emit(':tell', randomPhrase(jokes_array));
   },
+  
+ 'Unhandled': function() {
+       this.emit(':ask', 'Sorry, I didn\'t get that. Try asking.', 'Try asking.');
   }
-}
+ };
+
     
  // ADD HELPER FUNCTIONS HERE
  function randomPhrase(myData) {
@@ -43,4 +47,3 @@
        i = Math.floor(Math.random() * myData.length);
        return(myData[i]);
    }
-}
