@@ -16,19 +16,23 @@
      'LaunchRequest': function () {
          this.emit('MyIntent');
      },
-     /*
+  /*
   Alexa, ask <invocation_name> for a fact
   Alexa, ask <invocation_name> to tell me a fact
   */
  'FactIntent' : function () {
-       this.emit(':tell', 'Singing in the rain');
+       const facts_array = languageStrings.FACTS;
+       this.emit(':tell', randomPhrase(facts_array));
  },
+
   /*
    Alexa, ask <invocation_name> for a joke
    Alexa, ask <invocation_name> to tell me a joke
   */
  'JokeIntent' : function () {
-       this.emit(':tell', 'Chuck Norris calls David Guetta and asks him: David, what do you mean by the world is mine?');
+       const jokes_array = languageStrings.JOKES;
+       this.emit(':tell', randomPhrase(jokes_array));
+  },
   }
 }
     
