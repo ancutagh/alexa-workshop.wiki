@@ -1,3 +1,4 @@
+    'use strict';
     //setup 
     var Alexa = require('alexa-sdk');
 
