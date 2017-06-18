@@ -23,6 +23,11 @@
          'LaunchRequest': function () {
          this.emit('MyIntent');
      },
+     
+     'MyIntent': function () {
+         this.emit(':tell', 'Hello World from Alexa!');
+     },
+     
       /*
       Alexa, ask <invocation_name> for a fact
       Alexa, ask <invocation_name> to tell me a fact
