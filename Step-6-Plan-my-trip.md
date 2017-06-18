@@ -72,6 +72,17 @@
         var toCity=this.event.request.intent.slots.toCity.value;
         var travelDate=this.event.request.intent.slots.travelDate.value;
 
+         if(!fromCity) {
+            fromCity = 'Sunnyvale';
+        }
+        
+        if(!toCity) {
+            toCity = 'Seattle';
+        }
+        
+        if(!travelDate) {
+            travelDate = 'today';
+        }
         speechOutput+= " from "+ fromCity + " to "+ toCity+" on "+travelDate;
 
         //activity is optional so we'll add it to the output
